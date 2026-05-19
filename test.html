@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+<button onclick="sendData()">Send Test Data</button>
+
+<script>
+
+async function sendData() {
+
+    await fetch("http://localhost:3000/updatePlayers", {
+
+        method: "POST",
+
+        headers: {
+            "Content-Type": "application/json"
+        },
+
+        body: JSON.stringify({
+            online: 50
+        })
+
+    });
+
+    alert("Data Sent!");
+
+}
+
+</script>
+
+</body>
+</html>
